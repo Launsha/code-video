@@ -1,0 +1,16 @@
+# Gradle & build outputs
+.gradle/
+.kotlin/
+.build-outputs/
+build/
+app/build/
+
+# IDE & local config
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Generated keystore (decoded from debug.keystore.base64 in CI)
+debug.keystore
+captures/

@@ -2,6 +2,13 @@
 
 CodeVideo is a native **Android (Kotlin + Jetpack Compose)** rewrite of `Launsha/code-video`. Write deterministic JavaScript Canvas 2D compositions, preview live animations, lint your code, audition 532 synthetic sound effects, and render MP4 videos directly on your device.
 
+## Download APK via GitHub Actions
+
+1. Push repository ini ke GitHub (branch `main` atau `master`), atau jalankan workflow secara manual dari tab **Actions → Build Android APK → Run workflow**.
+2. Buka workflow run yang sudah selesai (berstatus hijau).
+3. Di bagian **Artifacts**, unduh **CodeVideo-debug-apk** atau **CodeVideo-release-apk**.
+4. Ekstrak file `.zip` lalu install file `.apk` di perangkat Android Anda.
+
 ## Features
 
 - **Editor**: 9 built-in 2D/3D composition templates (including **Kapsyen**), code editor with Reset/Export/Import, **Cek kode** static linter, and dynamic **Props** panel (`text`, `color`, `range`, `number`, `checkbox`, `image`).
