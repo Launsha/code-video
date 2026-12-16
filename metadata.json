@@ -1,0 +1,6 @@
+{
+  "name": "CodeVideo",
+  "description": "Write JavaScript Canvas 2D compositions, preview live animations, lint code, synthesize 532 sound effects, and render MP4 videos directly on Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
